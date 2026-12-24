@@ -1,5 +1,8 @@
 # Business simulation
 
+[![tests](https://github.com/MOS92400/business-simulation/actions/workflows/tests.yml/badge.svg)](https://github.com/MOS92400/business-simulation/actions/workflows/tests.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 How many desks should a bank branch open? Queueing formulas answer that only when the
 arrivals and the service times follow neat distributions. Real ones do not, so businesses
 simulate instead. This project builds the simulation from nothing.
@@ -48,4 +51,14 @@ One queue, identical desks, no lunch breaks, no customers who arrive together, a
 arrivals at the same rate all day. Real branches have a morning rush. Adding it means
 changing one line, the gap between arrivals.
 
-MIT license.
+## About this project
+
+Part of a set of open projects covering one university subject each, listed at
+[subjects explained](https://github.com/MOS92400/subjects-explained). Field: Simulation and operations research.
+Written in plain Python with no dependencies, so it runs anywhere Python runs.
+
+**Keywords:** discrete event simulation, queueing theory, Monte Carlo, random variate generation, replications, confidence interval, operations research.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
